@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ares — Web & Automation Engineer</title>
+<!-- Fonts: dual CDN with system fallback -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@700,600,500,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="c-dot" aria-hidden="true"></div>
+<div id="c-ring" aria-hidden="true"></div>
+
+<!-- Nav -->
+<nav id="nav" role="navigation" aria-label="Main">
+  <a href="#" class="logo" aria-label="Ares home">AR<span class="logo-dot">.</span></a>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="mailto:hello@areszyne.com" class="nav-cta" aria-label="Get in touch via email">
+    <span>Get in touch</span>
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <button class="nav-ham" id="nav-ham" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#work" class="mobile-link">Work</a>
+    <a href="#process" class="mobile-link">Process</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="mailto:hello@areszyne.com" class="mobile-link mobile-link-cta">Get in touch</a>
+  </nav>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-aura" aria-hidden="true"></div>
+  <div class="hero-aura-2" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="avail-badge" id="avail-badge" aria-label="Available for projects">
+      <span class="avail-dot" aria-hidden="true"></span>
+      Available for projects
+    </div>
+
+    <div class="hero-eyebrow" id="hero-eyebrow" aria-hidden="true">
+      <div class="hero-eyebrow-line"></div>
+      <span>Software Engineer &amp; Systems Builder — Warsaw, Poland</span>
+    </div>
+
+    <h1 class="hero-h" id="hero-h" aria-label="Systems that ship. Products that pay.">
+      <span class="line">
+        <span class="word">SYSTEMS</span>&nbsp;<span class="word">THAT</span>
+      </span>
+      <span class="line">
+        <span class="word accent">SHIP.</span>
+      </span>
+      <span class="line">
+        <span class="word">PRODUCTS</span>
+      </span>
+      <span class="line">
+        <span class="word">THAT</span>&nbsp;<span class="word">PAY.</span>
+      </span>
+    </h1>
+
+    <p class="hero-sub" id="hero-sub">
+      I build web products, automation systems, and digital assets for businesses that need results — not roadmaps. Serving Europe and beyond.
+    </p>
+
+    <div class="hero-actions" id="hero-actions">
+      <a href="#contact" class="btn-primary">
+        Start a project
+        <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M1.5 6.5h10M8 2.5l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#work" class="btn-text">
+        View work
+        <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M1.5 6.5h10M8 2.5l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll" id="hero-scroll" aria-hidden="true">
+    <span class="hero-scroll-label">Scroll</span>
+    <div class="hero-scroll-track"></div>
+  </div>
+</section>
+
+<!-- Stats -->
+<div class="stats" role="region" aria-label="Key stats">
+  <div class="stat-item">
+    <div class="stat-val"><span class="cnt" data-t="3">0</span><em>+</em></div>
+    <div class="stat-key">Live products</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-val"><span class="cnt" data-t="5">0</span><em>d</em></div>
+    <div class="stat-key">Avg. delivery</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-val"><em>€</em><span class="cnt" data-t="600">0</span></div>
+    <div class="stat-key">Starting price</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-val"><span class="cnt" data-t="100">0</span><em>%</em></div>
+    <div class="stat-key">Remote capable</div>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services" aria-labelledby="svc-title">
+  <div class="s-header">
+    <div>
+      <div class="s-kicker">01 — Services</div>
+      <h2 class="s-title" id="svc-title">What I build</h2>
+    </div>
+    <a href="#contact" class="s-action" aria-label="Request a quote">
+      Request a quote
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+
+  <div class="svc-list">
+    <article class="svc" tabindex="0">
+      <div class="svc-n" aria-hidden="true">01</div>
+      <div>
+        <div class="svc-tag">Web Development</div>
+        <h3 class="svc-name">Done-for-you web presence</h3>
+        <p class="svc-desc">Landing pages, booking systems, and full business sites built to convert. Fast. Mobile-first. No templates — every site is coded from scratch and designed for your specific customer.</p>
+        <div class="svc-stack" aria-label="Tech stack">
+          <span class="tag">Next.js</span><span class="tag">Tailwind</span><span class="tag">Supabase</span><span class="tag">Vercel</span><span class="tag">Stripe</span>
+        </div>
+      </div>
+      <div class="svc-price-wrap">
+        <div class="svc-from">From</div>
+        <div class="svc-price">€600</div>
+        <span class="svc-arrow" aria-hidden="true">↗</span>
+      </div>
+    </article>
+
+    <article class="svc" tabindex="0">
+      <div class="svc-n" aria-hidden="true">02</div>
+      <div>
+        <div class="svc-tag">Automation</div>
+        <h3 class="svc-name">Business automation</h3>
+        <p class="svc-desc">WhatsApp bots, invoice chasers, lead pipelines, booking automation. I replace the repetitive manual work costing your team hours every week — and make the ROI visible from day one.</p>
+        <div class="svc-stack" aria-label="Tech stack">
+          <span class="tag">n8n</span><span class="tag">Make</span><span class="tag">Twilio</span><span class="tag">Supabase</span><span class="tag">Resend</span>
+        </div>
+      </div>
+      <div class="svc-price-wrap">
+        <div class="svc-from">From</div>
+        <div class="svc-price">€800</div>
+        <span class="svc-arrow" aria-hidden="true">↗</span>
+      </div>
+    </article>
+
+    <article class="svc" tabindex="0">
+      <div class="svc-n" aria-hidden="true">03</div>
+      <div>
+        <div class="svc-tag">Visual Strategy</div>
+        <h3 class="svc-name">Pitch decks &amp; sales assets</h3>
+        <p class="svc-desc">Structured narrative decks for startups raising capital, agencies pitching enterprise clients, and businesses entering new markets. Delivered in 3–5 days. Built to close.</p>
+        <div class="svc-stack" aria-label="Tools">
+          <span class="tag">Figma</span><span class="tag">PowerPoint</span><span class="tag">HTML decks</span>
+        </div>
+      </div>
+      <div class="svc-price-wrap">
+        <div class="svc-from">From</div>
+        <div class="svc-price">€500</div>
+        <span class="svc-arrow" aria-hidden="true">↗</span>
+      </div>
+    </article>
+
+    <article class="svc" tabindex="0">
+      <div class="svc-n" aria-hidden="true">04</div>
+      <div>
+        <div class="svc-tag">Full-Stack Development</div>
+        <h3 class="svc-name">MVP &amp; internal tools</h3>
+        <p class="svc-desc">Full-stack applications for businesses that have outgrown off-the-shelf software. Customer portals, admin dashboards, internal tooling — scoped to your exact workflow, not a generic SaaS.</p>
+        <div class="svc-stack" aria-label="Tech stack">
+          <span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Stripe</span><span class="tag">TypeScript</span>
+        </div>
+      </div>
+      <div class="svc-price-wrap">
+        <div class="svc-from">From</div>
+        <div class="svc-price">€3,000</div>
+        <span class="svc-arrow" aria-hidden="true">↗</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Work -->
+<section id="work" aria-labelledby="work-title">
+  <div class="s-header">
+    <div>
+      <div class="s-kicker">02 — Work</div>
+      <h2 class="s-title" id="work-title">Shipped products</h2>
+    </div>
+    <a href="#contact" class="s-action" aria-label="Discuss your project">
+      Discuss your project
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+
+  <div class="work-grid">
+    <article class="wc">
+      <div class="wc-ghost" aria-hidden="true">01</div>
+      <div class="wc-tag">Grocery delivery &amp; remittance</div>
+      <h3 class="wc-name">Mwanda</h3>
+      <p class="wc-desc">Three live apps serving the Zimbabwean diaspora in Poland — grocery delivery, remittance, and community commerce. Full-stack with real-time order tracking and SMS notifications.</p>
+      <div class="wc-tags" aria-label="Tech stack">
+        <span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Twilio</span><span class="tag">Stripe</span>
+      </div>
+    </article>
+    <article class="wc">
+      <div class="wc-ghost" aria-hidden="true">02</div>
+      <div class="wc-tag">Desktop gaming app · Windows</div>
+      <h3 class="wc-name">SquadSync</h3>
+      <p class="wc-desc">Xbox gaming companion — real-time friends dashboard, Game Night planner, availability scheduler, and squad recap PNG exports. Microsoft Store submission in progress.</p>
+      <div class="wc-tags" aria-label="Tech stack">
+        <span class="tag">Tauri</span><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">Xbox API</span>
+      </div>
+    </article>
+    <article class="wc">
+      <div class="wc-ghost" aria-hidden="true">03</div>
+      <div class="wc-tag">Study abroad platform</div>
+      <h3 class="wc-name">Kuro Consultancy</h3>
+      <p class="wc-desc">Platform helping African students access European universities — application pipeline, document management, and partner integrations with ApplyBoard and IDP.</p>
+      <div class="wc-tags" aria-label="Tech stack">
+        <span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Resend</span><span class="tag">WhatsApp API</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Process -->
+<section id="process" aria-labelledby="proc-title">
+  <div class="s-header">
+    <div>
+      <div class="s-kicker">03 — Process</div>
+      <h2 class="s-title" id="proc-title">How it works</h2>
+    </div>
+  </div>
+  <div class="proc-grid">
+    <div class="ps">
+      <div class="ps-n" aria-hidden="true">01</div>
+      <h3 class="ps-title">Discovery call</h3>
+      <p class="ps-desc">20 minutes. I ask about your problem, not your budget. If I can solve it, I'll tell you exactly how and what it costs.</p>
+    </div>
+    <div class="ps">
+      <div class="ps-n" aria-hidden="true">02</div>
+      <h3 class="ps-title">Proposal</h3>
+      <p class="ps-desc">One page. Problem, solution, deliverables, timeline, price. No jargon. Sent the same day as the call.</p>
+    </div>
+    <div class="ps">
+      <div class="ps-n" aria-hidden="true">03</div>
+      <h3 class="ps-title">Build</h3>
+      <p class="ps-desc">50% deposit, then I build. Regular updates. No black box. No surprises at delivery.</p>
+    </div>
+    <div class="ps">
+      <div class="ps-n" aria-hidden="true">04</div>
+      <h3 class="ps-title">Delivery</h3>
+      <p class="ps-desc">Final payment on delivery. Full handover with docs. 14-day support window for any issues after launch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" aria-labelledby="cta-title">
+  <div class="cta-aura" aria-hidden="true"></div>
+  <div class="cta-eyebrow" id="cta-eyebrow">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="#c8a44a"/><circle cx="8" cy="8" r="7" stroke="#c8a44a" stroke-width="1" opacity=".3"/></svg>
+    Ready to build?
+  </div>
+  <h2 class="cta-h" id="cta-title">
+    LET'S MAKE<br>SOMETHING<br><span class="accent">THAT WORKS.</span>
+  </h2>
+  <a href="mailto:hello@areszyne.com" class="btn-primary" style="display:inline-flex">
+    Send me a message
+    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true" style="margin-left:8px"><path d="M1.5 6.5h10M8 2.5l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <div class="cta-socials" id="cta-links" role="list" aria-label="Social and contact links">
+    <a href="https://github.com/Ares-4" class="cta-link" role="listitem" target="_blank" rel="noopener">GitHub</a>
+    <div class="sep" aria-hidden="true"></div>
+    <a href="https://linkedin.com/in/ronald-kahoka" class="cta-link" role="listitem" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="sep" aria-hidden="true"></div>
+    <a href="https://wa.me/48000000000" class="cta-link" role="listitem" target="_blank" rel="noopener">WhatsApp</a>
+    <div class="sep" aria-hidden="true"></div>
+    <a href="mailto:hello@areszyne.com" class="cta-link" role="listitem">Email</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <a href="#" class="f-logo">AR<span class="f-logo-dot">.</span></a>
+  <p class="f-copy">© 2025 Ares · Warsaw, Poland</p>
+  </footer>
+
+<!-- GSAP CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js" defer></script>
+</body>
+</html>
